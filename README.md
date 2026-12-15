@@ -20,7 +20,7 @@ gpuwho record           sampling loop that keeps usage history (run as a service
 Requires Python 3 and `nvidia-smi`.
 
 ```
-sudo install -m 755 gpuwho /usr/local/bin/gpuwho
+sudo install -m 755 gpuwho.py /usr/local/bin/gpuwho
 sudo install -m 644 gpuwho-recorder.service /etc/systemd/system/
 sudo systemctl enable --now gpuwho-recorder
 ```
