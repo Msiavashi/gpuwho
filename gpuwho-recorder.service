@@ -1,0 +1,20 @@
+[Unit]
+Description=gpuwho GPU usage recorder (history for idle times and sessions)
+After=nvidia-persistenced.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/gpuwho record --state /var/lib/gpuwho/state.json
+Restart=always
+RestartSec=10
+StateDirectory=gpuwho
+StateDirectoryMode=0755
+UMask=0022
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+Nice=10
+
+[Install]
+WantedBy=multi-user.target
