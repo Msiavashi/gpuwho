@@ -1,5 +1,5 @@
 [Unit]
-Description=gpuwho GPU usage recorder (history for idle times and sessions)
+Description=gpuwho GPU usage recorder (history for idle times and sessions, GPU-hours ledger per user)
 After=nvidia-persistenced.service
 
 [Service]
